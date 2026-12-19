@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Email_automation: Warehouse Department Email Routing"
+type: software
+authors:
+  - family-names: Idogu
+    given-names: Kings Uthana
+    orcid: "https://orcid.org/0009-0009-4989-8126"
+    affiliation: "1Kings Ltd"
+repository-code: "https://github.com/Kingswithkings/Email_automation"
+license: MIT
+date-released: "2026-04-15"
+keywords:
+  - email classification
+  - message routing
+  - large language models
+  - Microsoft Graph
+  - Zoho Mail
+  - FastAPI
