@@ -17,3 +17,18 @@ keywords:
   - Microsoft Graph
   - Zoho Mail
   - FastAPI
+preferred-citation:
+  type: report
+  title: "Hybrid Rule and LLM Triage of Operational Email: Design, Failure Analysis and Evaluation of a Multi-Provider Department-Routing Service for Warehouse Operations"
+  authors:
+    - family-names: Idogu
+      given-names: Kings Uthana
+      orcid: "https://orcid.org/0009-0009-4989-8126"
+      affiliation: "1 Kings Ltd"
+  doi: 10.5281/zenodo.25729377
+  url: "https://zenodo.org/records/25729377"
+  version: "1.0"
+  date-released: "2026-12-28"
+  year: 2026
+  publisher:
+    name: Zenodo

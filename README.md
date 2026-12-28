@@ -1,8 +1,10 @@
 # Email_automation: Warehouse Department Email Routing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25729377.svg)](https://doi.org/10.5281/zenodo.25729377)
+
 Email_automation reads a shared business mailbox (Microsoft 365 or Zoho Mail). It assigns each new message to one of twelve departments and gives it a priority, then forwards an annotated copy to that department's mailbox. It was built for a small warehouse and distribution business whose suppliers, carriers, customers and staff all write to one inbox.
 
-A technical report covers the design, the evaluation and the known limitations in detail: *Hybrid Rule and LLM Triage of Operational Email* (Idogu, 2026). The Zenodo DOI will be added here once the report is deposited.
+A technical report covers the design, the evaluation and the known limitations in detail: *Hybrid Rule and LLM Triage of Operational Email* (Idogu, 2026), <https://doi.org/10.5281/zenodo.25729377>. It evaluates commit [`96da8a6`](https://github.com/Kingswithkings/Email_automation/tree/96da8a6ddbdcaa44dca8de4378d6111f3aa4c53f).
 
 ## How it works
 
@@ -87,7 +89,11 @@ These come from the evaluation in the technical report and have not yet been fix
 
 ## Citation
 
-If you use this software, cite it using [`CITATION.cff`](CITATION.cff).
+If you use this work, please cite the technical report:
+
+> Idogu, K. U. (2026). *Hybrid Rule and LLM Triage of Operational Email: Design, Failure Analysis and Evaluation of a Multi-Provider Department-Routing Service for Warehouse Operations* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25729377
+
+Citation metadata is in [`CITATION.cff`](CITATION.cff).
 
 ## Licence
 
